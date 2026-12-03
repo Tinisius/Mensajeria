@@ -29,20 +29,24 @@ const TEXTS = {
     // Navegación y encabezado
     nav_about: "Sobre mí",
     nav_projects: "Proyectos",
-    name: "Tu nombre",
+    nav_contact: "Contacto",
+    contact_intro:
+      "Si querés hablar de un proyecto, una oportunidad o simplemente charlar, escribime.",
+    name: "Agustin, Salemme Alonso",
     tagline:
-      "[Texto de presentación: una o dos frases sobre quién sos y qué hacés.]",
+      "Soy agustin, estudiante de ingenieria informatica de 3er año, entusiasta de la informatica, dispuesto a aprender y adaptarme a nuevas tecnologias, busco trabajo como informatico donde pueda resolver problemas mediante soluciones intuitivas",
 
     // Sobre mí
     k_career: "Carrera",
     v_career:
-      "[Ingeniería en … — Universidad Nacional de Mar del Plata. Año en curso, materias destacadas.]",
+      "Ingeniería en informatica — Universidad Nacional de Mar del Plata, 3er año",
     k_gpa: "Promedio",
-    v_gpa: "[X,XX]",
+    v_gpa: "8,16",
     k_goals: "Ambiciones",
-    v_goals: "[Qué querés lograr a corto y largo plazo.]",
+    v_goals:
+      "desarrollarme profesionalmente, ganar experiencia  crear proyectos increibles",
     k_interests: "Intereses",
-    v_interests: "[Arquitectura de computadoras, sistemas, redes, …]",
+    v_interests: "Arquitectura de computadoras, sistemas, redes, IA",
 
     // Textos comunes de los proyectos
     repo: "Ver repositorio",
@@ -81,20 +85,24 @@ const TEXTS = {
     // Navigation and header
     nav_about: "About me",
     nav_projects: "Projects",
-    name: "Your name",
+    nav_contact: "Contact",
+    contact_intro:
+      "If you want to talk about a project, an opportunity, or just chat, write to me.",
+    name: "Agustin, Salemme Alonso",
     tagline:
-      "[Intro text: one or two sentences about who you are and what you do.]",
+      "I am Agustin, a third-year computer engineering student and a computing enthusiast. Eager to learn and adapt to new technologies, I am seeking a position in the field of computing where I can solve problems through intuitive solutions.",
 
     // About me
     k_career: "Degree",
     v_career:
-      "[Engineering in … — National University of Mar del Plata. Current year, highlighted courses.]",
+      "Computer Engineering — National University of Mar del Plata, 3rd year",
     k_gpa: "GPA",
-    v_gpa: "[X.XX]",
+    v_gpa: "8.16",
     k_goals: "Ambitions",
-    v_goals: "[What you want to achieve, short and long term.]",
+    v_goals:
+      "develop myself professionally, gain experience, and create incredible projects",
     k_interests: "Interests",
-    v_interests: "[Computer architecture, systems, networks, …]",
+    v_interests: "Computer architecture, systems, networks, AI",
 
     // Shared project texts
     repo: "View repository",
@@ -147,11 +155,7 @@ const PROGRAMS = [
     en: "3_recursive_factorial",
     stdin: "9\n",
   },
-  {
-    id: "4_burbuja_random",
-    es: "4_burbuja_random",
-    en: "4_random_bubble",
-  },
+  { id: "4_burbuja_random", es: "4_burbuja_random", en: "4_random_bubble" },
   {
     id: "5_strings",
     es: "5_strings",

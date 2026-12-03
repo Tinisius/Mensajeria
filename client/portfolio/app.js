@@ -139,24 +139,24 @@ const TEXTS = {
  * Para agregar o quitar programas, solo hay que editar esta lista.
  * --------------------------------------------------------------------- */
 const PROGRAMS = [
-  { id: "1_fibonacci", es: "1_fibonacci", en: "1_fibonacci" },
-  { id: "2_bits", es: "2_bits", en: "2_bits" },
+  { id: "1_fibonacci", es: "1_fibonacci", en: "1_fibonacci", stdin: "7\n" },
+  { id: "2_bits", es: "2_bits", en: "2_bits", stdin: "37\n" },
   {
     id: "3_factorial_recursivo",
     es: "3_factorial_recursivo",
     en: "3_recursive_factorial",
+    stdin: "9\n",
   },
   {
     id: "4_burbuja_random",
     es: "4_burbuja_random",
     en: "4_random_bubble",
-    stdin: "hola\nabcdefgh\n",
   },
   {
     id: "5_strings",
     es: "5_strings",
     en: "5_strings",
-    params: "prueba 01 2",
+    stdin: "contratenme porfa\n",
   },
 ];
 

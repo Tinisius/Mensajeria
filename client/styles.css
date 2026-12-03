@@ -500,7 +500,7 @@ h1 {
   box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35);
   border-radius: 14px;
   width: 100%;
-  height: max(300px, 36vh);
+  height: max(400px, 36vh);
   max-width: 420px;
   padding: 28px;
   display: flex;

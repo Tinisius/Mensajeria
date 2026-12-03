@@ -1,0 +1,25 @@
+--- a/modules/utils.c	2026-12-02 22:33:05.252449719 +0000
++++ b/modules/utils.c	2026-12-02 22:30:37.216528993 +0000
+@@ -2,6 +2,7 @@
+ #include "../headers/constants.h"
+ #include "../headers/operators.h"
+ #include <stdbool.h>
++#include <errno.h>
+ #include <stdint.h>
+ #include <stdio.h>
+ #include <stdlib.h>
+--- a/modules/operators.c	2026-12-02 22:33:05.252265129 +0000
++++ b/modules/operators.c	2026-12-02 22:33:05.244574485 +0000
+@@ -77,7 +77,12 @@
+     break;
+     }
+     case 0: { // Clear Screen
++#ifdef __EMSCRIPTEN__
++        putchar('\f'); // la pagina web interpreta \f como "limpiar consola"
++        fflush(stdout);
++#else
+         system("cls");
++#endif
+         break;
+     }
+     case 15: { // BREAKPOINT

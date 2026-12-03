@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tinisius · Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#top">Tinisius</a>
+  <nav><a href="#about" data-i18n="nav_about"></a><a href="#projects" data-i18n="nav_projects"></a></nav>
+  <div class="lang" role="group" aria-label="Idioma / Language"><button data-lang="es" aria-pressed="true">ES</button><button data-lang="en" aria-pressed="false">EN</button></div>
+</div></header>
+
+<main class="wrap" id="top">
+<section id="about">
+  <h1 data-i18n="name"></h1>
+  <p class="lead" data-i18n="tagline"></p>
+  <h2 style="margin-top:56px" data-i18n="nav_about"></h2>
+  <dl>
+    <dt data-i18n="k_career"></dt><dd data-i18n="v_career"></dd>
+    <dt data-i18n="k_gpa"></dt><dd data-i18n="v_gpa"></dd>
+    <dt data-i18n="k_goals"></dt><dd data-i18n="v_goals"></dd>
+    <dt data-i18n="k_interests"></dt><dd data-i18n="v_interests"></dd>
+  </dl>
+</section>
+
+<section id="projects">
+  <h2 data-i18n="nav_projects"></h2>
+
+  <article class="proj" id="vm">
+    <h3 data-i18n="p1_t"></h3>
+    <ul class="tags"><li>C</li><li>WebAssembly</li></ul>
+    <p data-i18n="p1_d"></p>
+    <p class="links"><a href="https://github.com/Tinisius/VirtualMachine" data-i18n="repo"></a></p>
+    <div class="emu">
+      <div class="ctl">
+        <label><span data-i18n="e_prog"></span><select id="prog"></select></label>
+        <label><span data-i18n="e_mem"></span><input id="mem" type="number" min="1" value="16"></label>
+        <label><span data-i18n="e_params"></span><input id="params" type="text" size="16"></label>
+        <label class="chk"><input id="dis" type="checkbox"><span data-i18n="e_dis"></span></label>
+        <button class="run" id="run" data-i18n="e_run"></button>
+      </div>
+      <div class="ctl"><label style="flex:1"><span data-i18n="e_stdin"></span><textarea id="stdin" rows="2" spellcheck="false"></textarea></label></div>
+      <div class="panes">
+        <div class="pane"><h4 data-i18n="e_asm"></h4><pre id="asm" tabindex="0"></pre></div>
+        <div class="pane"><h4 data-i18n="e_out"></h4><pre id="out" tabindex="0" aria-live="polite"></pre></div>
+      </div>
+      <div class="status" id="status"></div>
+    </div>
+  </article>
+
+  <article class="proj row">
+    <div class="media" data-ph-key="soon"><video src="media/mensajeria.mp4" autoplay loop muted playsinline></video></div>
+    <div>
+      <h3 data-i18n="p2_t"></h3>
+      <ul class="tags"><li>Web</li><li>Dashboard</li><li>Minecraft</li></ul>
+      <p data-i18n="p2_d"></p>
+      <p class="links"><a href="https://tinisius.site" data-i18n="visit"></a><a href="https://github.com/Tinisius/Mensajeria" data-i18n="repo"></a></p>
+    </div>
+  </article>
+
+  <article class="proj row">
+    <div class="media" data-ph-key="soon"><video src="media/java.mp4" autoplay loop muted playsinline></video></div>
+    <div>
+      <h3 data-i18n="p3_t"></h3>
+      <ul class="tags"><li>Java</li><li>Maven</li><li>Swing</li><li>Threads</li></ul>
+      <p data-i18n="p3_d"></p>
+      <p class="links"><a href="https://github.com/CamilaSanchezB/TPGrupalProgramacionC2026" data-i18n="repo"></a></p>
+    </div>
+  </article>
+
+  <article class="proj row">
+    <div class="media" data-ph-key="soon"><video src="media/calc.mp4" autoplay loop muted playsinline></video></div>
+    <div>
+      <h3 data-i18n="p4_t"></h3>
+      <ul class="tags"><li>Python</li><li>Tkinter</li></ul>
+      <p data-i18n="p4_d"></p>
+      <p class="links"><span class="off" data-i18n="norepo"></span></p>
+    </div>
+  </article>
+</section>
+</main>
+<footer><div class="wrap">© Tinisius</div></footer>
+<script src="app.js?v=20261202"></script>
+</body>
+</html>

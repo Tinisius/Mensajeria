@@ -34,7 +34,7 @@ const TEXTS = {
       "Si querés hablar de un proyecto, una oportunidad o simplemente charlar, escribime.",
     name: "Agustin, Salemme Alonso",
     tagline:
-      "Soy agustin, estudiante de ingenieria informatica de 3er año, entusiasta de la informatica, dispuesto a aprender y adaptarme a nuevas tecnologias, busco trabajo como informatico donde pueda resolver problemas mediante soluciones intuitivas",
+      "Soy Agustin, estudiante de 3er año de ingenieria informatica, entusiasta de la computacion, dispuesto a aprender y adaptarme a nuevas tecnologias, busco trabajo donde poder analizar problemas y construir soluciones",
 
     // Sobre mí
     k_career: "Carrera",
@@ -44,7 +44,7 @@ const TEXTS = {
     v_gpa: "8,16",
     k_goals: "Ambiciones",
     v_goals:
-      "desarrollarme profesionalmente, ganar experiencia  crear proyectos increibles",
+      "Desarrollarme profesionalmente, ganar experiencia y crear proyectos increibles",
     k_interests: "Intereses",
     v_interests: "Arquitectura de computadoras, sistemas, redes, IA",
 
@@ -90,7 +90,7 @@ const TEXTS = {
       "If you want to talk about a project, an opportunity, or just chat, write to me.",
     name: "Agustin, Salemme Alonso",
     tagline:
-      "I am Agustin, a third-year computer engineering student and a computing enthusiast. Eager to learn and adapt to new technologies, I am seeking a position in the field of computing where I can solve problems through intuitive solutions.",
+      "I am Agustin, a third-year computer engineering student and a computing enthusiast. Eager to learn and adapt to new technologies, I am looking for a position where I can analyze problems and build solutions.",
 
     // About me
     k_career: "Degree",
@@ -100,7 +100,7 @@ const TEXTS = {
     v_gpa: "8.16",
     k_goals: "Ambitions",
     v_goals:
-      "develop myself professionally, gain experience, and create incredible projects",
+      "Develop myself professionally, gain experience and create incredible projects",
     k_interests: "Interests",
     v_interests: "Computer architecture, systems, networks, AI",
 

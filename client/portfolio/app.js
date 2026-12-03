@@ -74,7 +74,7 @@ const TEXTS = {
 
     // Proyectos 2, 3 y 4
     p2_t: "tinisius.site — mensajería, dashboard y servidor de Minecraft",
-    p2_d: "[Descripción breve: qué hace la página, qué tecnologías usa, cómo se conecta con el servidor.]",
+    p2_d: "Tinisius.site es una aplicación web de comunicación en tiempo real desarrollada con Node.js, Express, Socket.IO y MongoDB. Permite crear usuarios y salas privadas, enviar mensajes, etc.\n Tambien permite consultar los recursos del sistema de una Raspberry Pi 5 mediante su dashboard.\n También cuenta con una interfaz de encendido de un servidor de Minecraft alojado en la misma Pi5",
     p3_t: "Simulador de naves espaciales (Java)",
     p3_d: "Trabajo práctico grupal en Java con Maven. Naves con tripulación y misiones por turnos sobre un tablero, y un visor paralelo de productores y consumidores con hilos. Aplica los patrones Template Method, Double Dispatch, Observer, MVC, DAO/DTO y monitores para la concurrencia, con interfaz gráfica en Swing.",
     p4_t: "Calculadora (Python)",
@@ -130,7 +130,7 @@ const TEXTS = {
 
     // Projects 2, 3 and 4
     p2_t: "tinisius.site — messaging, dashboard and Minecraft server",
-    p2_d: "[Short description: what the site does, which technologies it uses, how it connects to the server.]",
+    p2_d: "Tinisius.site is a real-time communication web application developed using Node.js, Express, Socket.IO, and MongoDB. It allows for the creation of users and private rooms, the sending of messages, and more.\n It also enables the monitoring of system resources on a Raspberry Pi 5 via its dashboard.\n Additionally, it features an interface to start a Minecraft server hosted on that same Raspberry Pi 5.",
     p3_t: "Spaceship simulator (Java)",
     p3_d: "Group project in Java with Maven. Ships with crews and turn-based missions on a board, plus a parallel producer–consumer viewer built with threads. It applies Template Method, Double Dispatch, Observer, MVC, DAO/DTO and monitors for concurrency, with a Swing GUI.",
     p4_t: "Calculator (Python)",
